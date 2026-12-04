@@ -3,926 +3,926 @@
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 346.85,
-      "prev_close": 350.56,
-      "change": -3.71,
-      "change_pct": -1.06,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:31.173757Z"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 467.11,
-      "prev_close": 472.23,
-      "change": -5.12,
-      "change_pct": -1.08,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:31.634851Z"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 150.57,
-      "prev_close": 149.9,
-      "change": 0.67,
-      "change_pct": 0.45,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:32.131587Z"
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "price": 291.71,
-      "prev_close": 289.77,
-      "change": 1.94,
-      "change_pct": 0.67,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:32.619012Z"
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 258.78,
-      "prev_close": 260.63,
-      "change": -1.85,
-      "change_pct": -0.71,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:33.053004Z"
-    },
-    {
-      "symbol": "META",
-      "name": "Meta Platforms, Inc.",
-      "price": 627.51,
-      "prev_close": 640.4,
-      "change": -12.89,
-      "change_pct": -2.01,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:33.489051Z"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "price": 424.76,
-      "prev_close": 421.74,
-      "change": 3.02,
-      "change_pct": 0.72,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:33.906240Z"
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "price": 344.08,
-      "prev_close": 334.45,
-      "change": 9.63,
-      "change_pct": 2.88,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:34.395614Z"
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "price": 107.69,
-      "prev_close": 105.85,
-      "change": 1.84,
-      "change_pct": 1.74,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:34.873244Z"
-    },
-    {
-      "symbol": "NFLX",
-      "name": "Netflix, Inc.",
-      "price": 59.78,
-      "prev_close": 60.0,
-      "change": -0.22,
-      "change_pct": -0.37,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:35.309258Z"
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 490.43,
-      "prev_close": 450.32,
-      "change": 40.11,
-      "change_pct": 8.91,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:35.735697Z"
-    },
-    {
-      "symbol": "ADBE",
-      "name": "Adobe Inc.",
-      "price": 217.81,
-      "prev_close": 220.41,
-      "change": -2.6,
-      "change_pct": -1.18,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:36.172272Z"
-    },
-    {
-      "symbol": "CRM",
-      "name": "Salesforce, Inc.",
-      "price": 182.88,
-      "prev_close": 171.6,
-      "change": 11.28,
-      "change_pct": 6.57,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:36.670746Z"
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel Corporation",
-      "price": 63.06,
-      "prev_close": 59.55,
-      "change": 3.51,
-      "change_pct": 5.89,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:37.123715Z"
-    },
-    {
-      "symbol": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "price": 169.03,
-      "prev_close": 165.29,
-      "change": 3.74,
-      "change_pct": 2.26,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:37.583421Z"
-    },
-    {
-      "symbol": "TXN",
-      "name": "Texas Instruments Incorporated",
-      "price": 294.63,
-      "prev_close": 284.26,
-      "change": 10.37,
-      "change_pct": 3.65,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:38.089137Z"
-    },
-    {
-      "symbol": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "price": 344.08,
-      "prev_close": 327.46,
-      "change": 16.62,
-      "change_pct": 5.08,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:38.547970Z"
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "price": 761.1,
-      "prev_close": 708.8,
-      "change": 52.3,
-      "change_pct": 7.38,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:39.076376Z"
-    },
-    {
-      "symbol": "KLAC",
-      "name": "KLA Corporation",
-      "price": 154.29,
-      "prev_close": 146.13,
-      "change": 8.16,
-      "change_pct": 5.58,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:39.525902Z"
-    },
-    {
-      "symbol": "LRCX",
-      "name": "Lam Research Corporation",
-      "price": 210.94,
-      "prev_close": 196.0,
-      "change": 14.94,
-      "change_pct": 7.62,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:40.020395Z"
-    },
-    {
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway Inc.",
-      "price": 574.46,
-      "prev_close": 576.53,
-      "change": -2.07,
-      "change_pct": -0.36,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:41.469350Z"
-    },
-    {
-      "symbol": "JPM",
-      "name": "JPMorgan Chase & Co.",
-      "price": 320.91,
-      "prev_close": 324.8,
-      "change": -3.89,
-      "change_pct": -1.2,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:41.996841Z"
-    },
-    {
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "price": 430.33,
-      "prev_close": 432.99,
-      "change": -2.66,
-      "change_pct": -0.61,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:42.454374Z"
-    },
-    {
-      "symbol": "MA",
-      "name": "Mastercard Incorporated",
-      "price": 666.83,
-      "prev_close": 673.2,
-      "change": -6.37,
-      "change_pct": -0.95,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:42.902726Z"
-    },
-    {
-      "symbol": "BAC",
-      "name": "Bank of America Corporation",
-      "price": 47.49,
-      "prev_close": 48.51,
-      "change": -1.02,
-      "change_pct": -2.1,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:43.372002Z"
-    },
-    {
-      "symbol": "GS",
-      "name": "The Goldman Sachs Group, Inc.",
-      "price": 842.57,
-      "prev_close": 845.0,
-      "change": -2.43,
-      "change_pct": -0.29,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:43.828151Z"
-    },
-    {
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "price": 173.73,
-      "prev_close": 173.99,
-      "change": -0.26,
-      "change_pct": -0.15,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:44.313576Z"
-    },
-    {
-      "symbol": "WFC",
-      "name": "Wells Fargo & Company",
-      "price": 81.06,
-      "prev_close": 81.98,
-      "change": -0.92,
-      "change_pct": -1.12,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:44.801179Z"
-    },
-    {
-      "symbol": "AXP",
-      "name": "American Express Company",
-      "price": 313.06,
-      "prev_close": 320.44,
-      "change": -7.38,
-      "change_pct": -2.3,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:45.309297Z"
-    },
-    {
-      "symbol": "BLK",
-      "name": "BlackRock, Inc.",
-      "price": 1158.36,
-      "prev_close": 1171.0,
-      "change": -12.64,
-      "change_pct": -1.08,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:45.766656Z"
-    },
-    {
-      "symbol": "SCHW",
-      "name": "The Charles Schwab Corporation",
-      "price": 90.53,
-      "prev_close": 92.29,
-      "change": -1.76,
-      "change_pct": -1.91,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:46.233932Z"
-    },
-    {
-      "symbol": "C",
-      "name": "Citigroup Inc.",
-      "price": 117.62,
-      "prev_close": 118.75,
-      "change": -1.13,
-      "change_pct": -0.95,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:46.703578Z"
-    },
-    {
-      "symbol": "SPGI",
-      "name": "S&P Global Inc.",
-      "price": 461.07,
-      "prev_close": 468.0,
-      "change": -6.93,
-      "change_pct": -1.48,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:47.184987Z"
-    },
-    {
-      "symbol": "MCO",
-      "name": "Moody's Corporation",
-      "price": 484.27,
-      "prev_close": 487.51,
-      "change": -3.24,
-      "change_pct": -0.66,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:47.698541Z"
-    },
-    {
-      "symbol": "COF",
-      "name": "Capital One Financial Corporation",
-      "price": 179.46,
-      "prev_close": 183.21,
-      "change": -3.75,
-      "change_pct": -2.05,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:48.184929Z"
-    },
-    {
-      "symbol": "LLY",
-      "name": "Eli Lilly and Company",
-      "price": 1390.95,
-      "prev_close": 1414.27,
-      "change": -23.32,
-      "change_pct": -1.65,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:48.677691Z"
-    },
-    {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "price": 362.97,
-      "prev_close": 359.7,
-      "change": 3.27,
-      "change_pct": 0.91,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:49.149220Z"
-    },
-    {
-      "symbol": "JNJ",
-      "name": "Johnson & Johnson",
-      "price": 264.38,
-      "prev_close": 267.7,
-      "change": -3.32,
-      "change_pct": -1.24,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:49.657835Z"
-    },
-    {
-      "symbol": "ABBV",
-      "name": "AbbVie Inc.",
-      "price": 285.6,
-      "prev_close": 286.4,
-      "change": -0.8,
-      "change_pct": -0.28,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:50.093161Z"
-    },
-    {
-      "symbol": "MRK",
-      "name": "Merck & Co., Inc.",
-      "price": 142.75,
-      "prev_close": 142.52,
-      "change": 0.23,
-      "change_pct": 0.16,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:50.602344Z"
-    },
-    {
-      "symbol": "TMO",
-      "name": "Thermo Fisher Scientific Inc.",
-      "price": 694.51,
-      "prev_close": 704.98,
-      "change": -10.47,
-      "change_pct": -1.49,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:52.068896Z"
-    },
-    {
-      "symbol": "ABT",
-      "name": "Abbott Laboratories",
-      "price": 102.11,
-      "prev_close": 106.2,
-      "change": -4.09,
-      "change_pct": -3.85,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:52.545795Z"
-    },
-    {
-      "symbol": "DHR",
-      "name": "Danaher Corporation",
-      "price": 228.38,
-      "prev_close": 228.68,
-      "change": -0.3,
-      "change_pct": -0.13,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:53.023548Z"
-    },
-    {
-      "symbol": "AMGN",
-      "name": "Amgen Inc.",
-      "price": 477.52,
-      "prev_close": 482.43,
-      "change": -4.91,
-      "change_pct": -1.02,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:53.485273Z"
-    },
-    {
-      "symbol": "ISRG",
-      "name": "Intuitive Surgical, Inc.",
-      "price": 419.0,
-      "prev_close": 417.36,
-      "change": 1.64,
-      "change_pct": 0.39,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:53.948209Z"
-    },
-    {
-      "symbol": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "price": 171.8,
-      "prev_close": 175.79,
-      "change": -3.99,
-      "change_pct": -2.27,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:54.394642Z"
-    },
-    {
-      "symbol": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated",
-      "price": 532.75,
-      "prev_close": 540.0,
-      "change": -7.25,
-      "change_pct": -1.34,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:54.824201Z"
-    },
-    {
-      "symbol": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "price": 1001.37,
-      "prev_close": 998.61,
-      "change": 2.76,
-      "change_pct": 0.28,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:55.261062Z"
-    },
-    {
-      "symbol": "BSX",
-      "name": "Boston Scientific Corporation",
-      "price": 44.1,
-      "prev_close": 44.1,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:55.695909Z"
-    },
-    {
-      "symbol": "SYK",
-      "name": "Stryker Corporation",
-      "price": 313.65,
-      "prev_close": 317.25,
-      "change": -3.6,
-      "change_pct": -1.13,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:56.163972Z"
-    },
-    {
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "price": 1095.26,
-      "prev_close": 1089.73,
-      "change": 5.53,
-      "change_pct": 0.51,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:56.618618Z"
-    },
-    {
-      "symbol": "WMT",
-      "name": "Walmart Inc.",
-      "price": 126.04,
-      "prev_close": 126.82,
-      "change": -0.78,
-      "change_pct": -0.62,
-      "currency": "USD",
-      "market": "US",
-      "updated_at": "2026-12-04T08:46:57.116161Z"
-    },
-    {
-      "symbol": "HD",
-      "name": "The Home Depot, Inc.",
-      "price": 354.87,
-      "prev_close": 355.21,
+      "price": 345.87,
+      "prev_close": 346.21,
       "change": -0.34,
       "change_pct": -0.1,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:46:57.644150Z"
+      "updated_at": "2026-12-04T21:23:24.347841Z"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 450.0,
+      "prev_close": 467.15,
+      "change": -17.15,
+      "change_pct": -3.67,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:24.725660Z"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 138.81,
+      "prev_close": 149.83,
+      "change": -11.02,
+      "change_pct": -7.36,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:25.148426Z"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 285.39,
+      "prev_close": 291.3,
+      "change": -5.91,
+      "change_pct": -2.03,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:25.519880Z"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 254.52,
+      "prev_close": 258.66,
+      "change": -4.14,
+      "change_pct": -1.6,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:25.899501Z"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 625.7,
+      "prev_close": 627.43,
+      "change": -1.73,
+      "change_pct": -0.28,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:26.236979Z"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 410.65,
+      "prev_close": 421.99,
+      "change": -11.34,
+      "change_pct": -2.69,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:26.558656Z"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 317.18,
+      "prev_close": 343.5,
+      "change": -26.32,
+      "change_pct": -7.66,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:26.940137Z"
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "price": 97.52,
+      "prev_close": 107.98,
+      "change": -10.46,
+      "change_pct": -9.69,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:27.308715Z"
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc.",
+      "price": 57.98,
+      "prev_close": 59.57,
+      "change": -1.59,
+      "change_pct": -2.67,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:28.391626Z"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 451.14,
+      "prev_close": 490.29,
+      "change": -39.15,
+      "change_pct": -7.99,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:28.728915Z"
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "price": 218.6,
+      "prev_close": 218.01,
+      "change": 0.59,
+      "change_pct": 0.27,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:29.153530Z"
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce, Inc.",
+      "price": 180.23,
+      "prev_close": 181.7,
+      "change": -1.47,
+      "change_pct": -0.81,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:29.523751Z"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "price": 58.51,
+      "prev_close": 62.74,
+      "change": -4.23,
+      "change_pct": -6.74,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:30.059663Z"
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "price": 161.97,
+      "prev_close": 168.0,
+      "change": -6.03,
+      "change_pct": -3.59,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:30.545098Z"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "price": 282.19,
+      "prev_close": 292.71,
+      "change": -10.52,
+      "change_pct": -3.59,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:31.036285Z"
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "price": 321.6,
+      "prev_close": 343.81,
+      "change": -22.21,
+      "change_pct": -6.46,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:31.385570Z"
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 727.08,
+      "prev_close": 769.1,
+      "change": -42.02,
+      "change_pct": -5.46,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:31.807883Z"
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "price": 145.65,
+      "prev_close": 155.0,
+      "change": -9.35,
+      "change_pct": -6.03,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:32.289759Z"
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation",
+      "price": 196.5,
+      "prev_close": 211.0,
+      "change": -14.5,
+      "change_pct": -6.87,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:32.686892Z"
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "price": 581.95,
+      "prev_close": 574.75,
+      "change": 7.2,
+      "change_pct": 1.25,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:34.052324Z"
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "price": 317.85,
+      "prev_close": 320.5,
+      "change": -2.65,
+      "change_pct": -0.83,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:34.550757Z"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "price": 430.97,
+      "prev_close": 429.8,
+      "change": 1.17,
+      "change_pct": 0.27,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:34.981842Z"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "price": 668.06,
+      "prev_close": 666.0,
+      "change": 2.06,
+      "change_pct": 0.31,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:35.423531Z"
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corporation",
+      "price": 46.8,
+      "prev_close": 47.55,
+      "change": -0.75,
+      "change_pct": -1.58,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:35.868534Z"
+    },
+    {
+      "symbol": "GS",
+      "name": "The Goldman Sachs Group, Inc.",
+      "price": 819.5,
+      "prev_close": 842.5,
+      "change": -23.0,
+      "change_pct": -2.73,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:36.323504Z"
+    },
+    {
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "price": 169.9,
+      "prev_close": 173.73,
+      "change": -3.83,
+      "change_pct": -2.2,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:36.694874Z"
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "price": 80.59,
+      "prev_close": 81.0,
+      "change": -0.41,
+      "change_pct": -0.51,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:37.175217Z"
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express Company",
+      "price": 309.04,
+      "prev_close": 313.06,
+      "change": -4.02,
+      "change_pct": -1.28,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:37.571050Z"
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock, Inc.",
+      "price": 1144.7,
+      "prev_close": 1155.5,
+      "change": -10.8,
+      "change_pct": -0.93,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:37.967827Z"
+    },
+    {
+      "symbol": "SCHW",
+      "name": "The Charles Schwab Corporation",
+      "price": 89.89,
+      "prev_close": 90.75,
+      "change": -0.86,
+      "change_pct": -0.95,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:38.361583Z"
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup Inc.",
+      "price": 116.59,
+      "prev_close": 118.5,
+      "change": -1.91,
+      "change_pct": -1.61,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:38.840575Z"
+    },
+    {
+      "symbol": "SPGI",
+      "name": "S&P Global Inc.",
+      "price": 469.16,
+      "prev_close": 461.07,
+      "change": 8.09,
+      "change_pct": 1.75,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:39.256319Z"
+    },
+    {
+      "symbol": "MCO",
+      "name": "Moody's Corporation",
+      "price": 491.57,
+      "prev_close": 484.27,
+      "change": 7.3,
+      "change_pct": 1.51,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:39.694978Z"
+    },
+    {
+      "symbol": "COF",
+      "name": "Capital One Financial Corporation",
+      "price": 177.09,
+      "prev_close": 179.16,
+      "change": -2.07,
+      "change_pct": -1.16,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:40.103011Z"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "price": 1424.07,
+      "prev_close": 1391.0,
+      "change": 33.07,
+      "change_pct": 2.38,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:40.555476Z"
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "price": 362.16,
+      "prev_close": 362.89,
+      "change": -0.73,
+      "change_pct": -0.2,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:40.928815Z"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 268.29,
+      "prev_close": 264.26,
+      "change": 4.03,
+      "change_pct": 1.53,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:41.569569Z"
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie Inc.",
+      "price": 289.55,
+      "prev_close": 285.17,
+      "change": 4.38,
+      "change_pct": 1.54,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:41.907641Z"
+    },
+    {
+      "symbol": "MRK",
+      "name": "Merck & Co., Inc.",
+      "price": 144.56,
+      "prev_close": 142.96,
+      "change": 1.6,
+      "change_pct": 1.12,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:42.360681Z"
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific Inc.",
+      "price": 705.92,
+      "prev_close": 694.56,
+      "change": 11.36,
+      "change_pct": 1.64,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:43.748691Z"
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories",
+      "price": 103.81,
+      "prev_close": 101.91,
+      "change": 1.9,
+      "change_pct": 1.86,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:44.196824Z"
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation",
+      "price": 232.6,
+      "prev_close": 230.03,
+      "change": 2.57,
+      "change_pct": 1.12,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:44.573542Z"
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "price": 485.35,
+      "prev_close": 476.01,
+      "change": 9.34,
+      "change_pct": 1.96,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:44.916451Z"
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical, Inc.",
+      "price": 421.63,
+      "prev_close": 419.0,
+      "change": 2.63,
+      "change_pct": 0.63,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:45.277258Z"
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "price": 174.92,
+      "prev_close": 171.24,
+      "change": 3.68,
+      "change_pct": 2.15,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:45.673572Z"
+    },
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorporated",
+      "price": 547.34,
+      "prev_close": 532.0,
+      "change": 15.34,
+      "change_pct": 2.88,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:46.026857Z"
+    },
+    {
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "price": 1018.84,
+      "prev_close": 997.89,
+      "change": 20.95,
+      "change_pct": 2.1,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:46.360043Z"
+    },
+    {
+      "symbol": "BSX",
+      "name": "Boston Scientific Corporation",
+      "price": 44.97,
+      "prev_close": 44.05,
+      "change": 0.92,
+      "change_pct": 2.09,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:46.739833Z"
+    },
+    {
+      "symbol": "SYK",
+      "name": "Stryker Corporation",
+      "price": 316.29,
+      "prev_close": 313.65,
+      "change": 2.64,
+      "change_pct": 0.84,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:47.225571Z"
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "price": 1105.04,
+      "prev_close": 1094.5,
+      "change": 10.54,
+      "change_pct": 0.96,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:47.720648Z"
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc.",
+      "price": 126.76,
+      "prev_close": 125.9,
+      "change": 0.86,
+      "change_pct": 0.68,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:48.254169Z"
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot, Inc.",
+      "price": 356.79,
+      "prev_close": 354.88,
+      "change": 1.91,
+      "change_pct": 0.54,
+      "currency": "USD",
+      "market": "US",
+      "updated_at": "2026-12-04T21:23:48.656288Z"
     },
     {
       "symbol": "MCD",
       "name": "McDonald's Corporation",
-      "price": 281.0,
-      "prev_close": 278.2,
-      "change": 2.8,
-      "change_pct": 1.01,
+      "price": 284.64,
+      "prev_close": 280.79,
+      "change": 3.85,
+      "change_pct": 1.37,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:46:58.178761Z"
+      "updated_at": "2026-12-04T21:23:49.148872Z"
     },
     {
       "symbol": "SBUX",
       "name": "Starbucks Corporation",
-      "price": 109.4,
-      "prev_close": 110.2,
-      "change": -0.8,
-      "change_pct": -0.73,
+      "price": 109.37,
+      "prev_close": 109.06,
+      "change": 0.31,
+      "change_pct": 0.28,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:46:58.682301Z"
+      "updated_at": "2026-12-04T21:23:49.606567Z"
     },
     {
       "symbol": "NKE",
       "name": "NIKE, Inc.",
-      "price": 36.07,
-      "prev_close": 35.44,
-      "change": 0.63,
-      "change_pct": 1.78,
+      "price": 34.74,
+      "prev_close": 35.97,
+      "change": -1.23,
+      "change_pct": -3.42,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:46:59.195018Z"
+      "updated_at": "2026-12-04T21:23:50.031612Z"
     },
     {
       "symbol": "LOW",
       "name": "Lowe's Companies, Inc.",
-      "price": 238.08,
-      "prev_close": 236.47,
-      "change": 1.61,
-      "change_pct": 0.68,
+      "price": 239.53,
+      "prev_close": 238.08,
+      "change": 1.45,
+      "change_pct": 0.61,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:46:59.826319Z"
+      "updated_at": "2026-12-04T21:23:50.430822Z"
     },
     {
       "symbol": "TGT",
       "name": "Target Corporation",
-      "price": 175.95,
-      "prev_close": 176.25,
-      "change": -0.3,
-      "change_pct": -0.17,
+      "price": 176.84,
+      "prev_close": 175.53,
+      "change": 1.31,
+      "change_pct": 0.75,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:00.359140Z"
+      "updated_at": "2026-12-04T21:23:50.853559Z"
     },
     {
       "symbol": "BKNG",
       "name": "Booking Holdings Inc.",
-      "price": 147.92,
-      "prev_close": 151.4,
-      "change": -3.48,
-      "change_pct": -2.3,
+      "price": 150.5,
+      "prev_close": 148.26,
+      "change": 2.24,
+      "change_pct": 1.51,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:00.903051Z"
+      "updated_at": "2026-12-04T21:23:51.262590Z"
     },
     {
       "symbol": "MAR",
       "name": "Marriott International, Inc.",
-      "price": 424.05,
-      "prev_close": 427.0,
-      "change": -2.95,
-      "change_pct": -0.69,
+      "price": 423.03,
+      "prev_close": 424.01,
+      "change": -0.98,
+      "change_pct": -0.23,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:01.362600Z"
+      "updated_at": "2026-12-04T21:23:51.657276Z"
     },
     {
       "symbol": "HLT",
       "name": "Hilton Worldwide Holdings Inc.",
-      "price": 368.93,
-      "prev_close": 373.59,
-      "change": -4.66,
-      "change_pct": -1.25,
+      "price": 369.84,
+      "prev_close": 368.93,
+      "change": 0.91,
+      "change_pct": 0.25,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:02.811775Z"
+      "updated_at": "2026-12-04T21:23:53.061506Z"
     },
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "price": 161.37,
-      "prev_close": 163.17,
-      "change": -1.8,
-      "change_pct": -1.1,
+      "price": 162.3,
+      "prev_close": 161.19,
+      "change": 1.11,
+      "change_pct": 0.69,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:03.316375Z"
+      "updated_at": "2026-12-04T21:23:53.530950Z"
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
-      "price": 212.33,
-      "prev_close": 216.01,
-      "change": -3.68,
-      "change_pct": -1.7,
+      "price": 212.31,
+      "prev_close": 212.26,
+      "change": 0.05,
+      "change_pct": 0.02,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:03.820736Z"
+      "updated_at": "2026-12-04T21:23:54.353759Z"
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc.",
-      "price": 596.11,
-      "prev_close": 583.7,
-      "change": 12.41,
-      "change_pct": 2.13,
+      "price": 586.44,
+      "prev_close": 597.83,
+      "change": -11.39,
+      "change_pct": -1.91,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:04.328003Z"
+      "updated_at": "2026-12-04T21:23:54.793208Z"
     },
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "price": 339.54,
-      "prev_close": 336.5,
-      "change": 3.04,
-      "change_pct": 0.9,
+      "price": 336.82,
+      "prev_close": 338.23,
+      "change": -1.41,
+      "change_pct": -0.42,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:04.839016Z"
+      "updated_at": "2026-12-04T21:23:55.204595Z"
     },
     {
       "symbol": "BA",
       "name": "The Boeing Company",
-      "price": 173.57,
-      "prev_close": 172.61,
-      "change": 0.96,
-      "change_pct": 0.56,
+      "price": 169.49,
+      "prev_close": 173.26,
+      "change": -3.77,
+      "change_pct": -2.18,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:05.322842Z"
+      "updated_at": "2026-12-04T21:23:55.611066Z"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
-      "price": 205.49,
-      "prev_close": 203.5,
-      "change": 1.99,
-      "change_pct": 0.98,
+      "price": 206.26,
+      "prev_close": 205.49,
+      "change": 0.77,
+      "change_pct": 0.37,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:05.819266Z"
+      "updated_at": "2026-12-04T21:23:56.099241Z"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International Inc.",
-      "price": 237.32,
-      "prev_close": 233.07,
-      "change": 4.25,
-      "change_pct": 1.82,
+      "price": 232.74,
+      "prev_close": 236.8,
+      "change": -4.06,
+      "change_pct": -1.71,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:06.355219Z"
+      "updated_at": "2026-12-04T21:23:56.504122Z"
     },
     {
       "symbol": "UPS",
       "name": "United Parcel Service, Inc.",
-      "price": 119.13,
-      "prev_close": 117.5,
-      "change": 1.63,
-      "change_pct": 1.39,
+      "price": 119.1,
+      "prev_close": 118.53,
+      "change": 0.57,
+      "change_pct": 0.48,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:06.866739Z"
+      "updated_at": "2026-12-04T21:23:56.907694Z"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corporation",
-      "price": 618.28,
-      "prev_close": 606.65,
-      "change": 11.63,
-      "change_pct": 1.92,
+      "price": 627.11,
+      "prev_close": 618.28,
+      "change": 8.83,
+      "change_pct": 1.43,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:07.377596Z"
+      "updated_at": "2026-12-04T21:23:57.370626Z"
     },
     {
       "symbol": "DE",
       "name": "Deere & Company",
-      "price": 665.79,
-      "prev_close": 644.01,
-      "change": 21.78,
-      "change_pct": 3.38,
+      "price": 670.16,
+      "prev_close": 663.84,
+      "change": 6.32,
+      "change_pct": 0.95,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:07.869748Z"
+      "updated_at": "2026-12-04T21:23:57.803675Z"
     },
     {
       "symbol": "DIS",
       "name": "The Walt Disney Company",
-      "price": 129.95,
-      "prev_close": 131.2,
-      "change": -1.25,
-      "change_pct": -0.95,
+      "price": 130.03,
+      "prev_close": 129.88,
+      "change": 0.15,
+      "change_pct": 0.12,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:08.382824Z"
+      "updated_at": "2026-12-04T21:23:58.275801Z"
     },
     {
       "symbol": "CMCSA",
       "name": "Comcast Corporation",
-      "price": 24.91,
-      "prev_close": 25.28,
-      "change": -0.37,
-      "change_pct": -1.46,
+      "price": 24.45,
+      "prev_close": 24.87,
+      "change": -0.42,
+      "change_pct": -1.69,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:08.855588Z"
+      "updated_at": "2026-12-04T21:23:58.795055Z"
     },
     {
       "symbol": "T",
       "name": "AT&T Inc.",
-      "price": 22.89,
-      "prev_close": 23.05,
-      "change": -0.16,
-      "change_pct": -0.69,
+      "price": 22.9,
+      "prev_close": 22.87,
+      "change": 0.03,
+      "change_pct": 0.13,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:09.350202Z"
+      "updated_at": "2026-12-04T21:23:59.219253Z"
     },
     {
       "symbol": "VZ",
       "name": "Verizon Communications Inc.",
-      "price": 47.43,
-      "prev_close": 47.81,
-      "change": -0.38,
-      "change_pct": -0.79,
+      "price": 48.45,
+      "prev_close": 47.41,
+      "change": 1.04,
+      "change_pct": 2.19,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:09.825941Z"
+      "updated_at": "2026-12-04T21:23:59.603745Z"
     },
     {
       "symbol": "TMUS",
       "name": "T-Mobile US, Inc.",
-      "price": 168.72,
-      "prev_close": 173.62,
-      "change": -4.9,
-      "change_pct": -2.82,
+      "price": 168.17,
+      "prev_close": 168.58,
+      "change": -0.41,
+      "change_pct": -0.24,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:10.269171Z"
+      "updated_at": "2026-12-04T21:24:00.037111Z"
     },
     {
       "symbol": "PYPL",
       "name": "PayPal Holdings, Inc.",
-      "price": 58.03,
-      "prev_close": 59.04,
-      "change": -1.01,
-      "change_pct": -1.71,
+      "price": 57.51,
+      "prev_close": 57.95,
+      "change": -0.44,
+      "change_pct": -0.76,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:10.741910Z"
+      "updated_at": "2026-12-04T21:24:00.438870Z"
     },
     {
       "symbol": "UBER",
       "name": "Uber Technologies, Inc.",
-      "price": 65.34,
-      "prev_close": 66.14,
-      "change": -0.8,
-      "change_pct": -1.21,
+      "price": 64.56,
+      "prev_close": 65.23,
+      "change": -0.67,
+      "change_pct": -1.03,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:11.155816Z"
+      "updated_at": "2026-12-04T21:24:00.889640Z"
     },
     {
       "symbol": "ABNB",
       "name": "Airbnb, Inc.",
-      "price": 182.18,
-      "prev_close": 184.0,
-      "change": -1.82,
-      "change_pct": -0.99,
+      "price": 180.46,
+      "prev_close": 182.18,
+      "change": -1.72,
+      "change_pct": -0.94,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:11.574150Z"
+      "updated_at": "2026-12-04T21:24:01.228817Z"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
-      "price": 283.61,
-      "prev_close": 317.63,
-      "change": -34.02,
-      "change_pct": -10.71,
+      "price": 293.19,
+      "prev_close": 283.77,
+      "change": 9.42,
+      "change_pct": 3.32,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:12.012395Z"
+      "updated_at": "2026-12-04T21:24:01.550300Z"
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 181.77,
-      "prev_close": 181.54,
-      "change": 0.23,
-      "change_pct": 0.13,
+      "price": 177.92,
+      "prev_close": 181.58,
+      "change": -3.66,
+      "change_pct": -2.02,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:13.433364Z"
+      "updated_at": "2026-12-04T21:24:02.914737Z"
     },
     {
       "symbol": "COIN",
       "name": "Coinbase Global, Inc.",
-      "price": 97.38,
-      "prev_close": 106.76,
-      "change": -9.38,
-      "change_pct": -8.79,
+      "price": 91.32,
+      "prev_close": 98.5,
+      "change": -7.18,
+      "change_pct": -7.29,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:13.852846Z"
+      "updated_at": "2026-12-04T21:24:03.271655Z"
     },
     {
       "symbol": "SHOP",
       "name": "Shopify Inc.",
-      "price": 140.92,
-      "prev_close": 141.2,
-      "change": -0.28,
-      "change_pct": -0.2,
+      "price": 141.67,
+      "prev_close": 140.8,
+      "change": 0.87,
+      "change_pct": 0.62,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:14.271991Z"
+      "updated_at": "2026-12-04T21:24:03.595804Z"
     },
     {
       "symbol": "ZM",
       "name": "Zoom Communications, Inc.",
-      "price": 90.91,
-      "prev_close": 89.3,
-      "change": 1.61,
-      "change_pct": 1.8,
+      "price": 90.15,
+      "prev_close": 90.54,
+      "change": -0.39,
+      "change_pct": -0.43,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:14.700591Z"
+      "updated_at": "2026-12-04T21:24:03.962433Z"
     },
     {
       "symbol": "ROKU",
@@ -933,128 +933,128 @@
       "change_pct": 0.0,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:15.122092Z"
+      "updated_at": "2026-12-04T21:24:04.303890Z"
     },
     {
       "symbol": "RBLX",
       "name": "Roblox Corporation",
-      "price": 57.1,
-      "prev_close": 57.7,
-      "change": -0.6,
-      "change_pct": -1.04,
+      "price": 59.74,
+      "prev_close": 57.31,
+      "change": 2.43,
+      "change_pct": 4.24,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:15.540590Z"
+      "updated_at": "2026-12-04T21:24:04.649918Z"
     },
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets, Inc.",
-      "price": 73.2,
-      "prev_close": 74.51,
-      "change": -1.31,
-      "change_pct": -1.76,
+      "price": 69.06,
+      "prev_close": 73.7,
+      "change": -4.64,
+      "change_pct": -6.3,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:15.968220Z"
+      "updated_at": "2026-12-04T21:24:04.984301Z"
     },
     {
       "symbol": "RIVN",
       "name": "Rivian Automotive, Inc.",
-      "price": 12.21,
-      "prev_close": 12.25,
-      "change": -0.04,
-      "change_pct": -0.33,
+      "price": 12.31,
+      "prev_close": 12.22,
+      "change": 0.09,
+      "change_pct": 0.74,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:16.401416Z"
+      "updated_at": "2026-12-04T21:24:05.411380Z"
     },
     {
       "symbol": "LCID",
       "name": "Lucid Group, Inc.",
-      "price": 2.82,
-      "prev_close": 2.78,
-      "change": 0.04,
-      "change_pct": 1.44,
+      "price": 2.75,
+      "prev_close": 2.82,
+      "change": -0.07,
+      "change_pct": -2.48,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:16.816312Z"
+      "updated_at": "2026-12-04T21:24:05.761498Z"
     },
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF Trust",
-      "price": 739.18,
-      "prev_close": 735.04,
-      "change": 4.14,
-      "change_pct": 0.56,
+      "price": 728.08,
+      "prev_close": 737.88,
+      "change": -9.8,
+      "change_pct": -1.33,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:17.290128Z"
+      "updated_at": "2026-12-04T21:24:06.579643Z"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust",
-      "price": 672.16,
-      "prev_close": 661.17,
-      "change": 10.99,
-      "change_pct": 1.66,
+      "price": 654.41,
+      "prev_close": 671.2,
+      "change": -16.79,
+      "change_pct": -2.5,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:17.736790Z"
+      "updated_at": "2026-12-04T21:24:06.983990Z"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Industrial A",
-      "price": 511.73,
-      "prev_close": 510.07,
-      "change": 1.66,
-      "change_pct": 0.33,
+      "price": 507.56,
+      "prev_close": 510.89,
+      "change": -3.33,
+      "change_pct": -0.65,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:18.208966Z"
+      "updated_at": "2026-12-04T21:24:07.394917Z"
     },
     {
       "symbol": "VTI",
       "name": "Vanguard Morningstar Total Stock Market ",
-      "price": 364.87,
-      "prev_close": 363.5,
-      "change": 1.37,
-      "change_pct": 0.38,
+      "price": 359.9,
+      "prev_close": 364.68,
+      "change": -4.78,
+      "change_pct": -1.31,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:18.679450Z"
+      "updated_at": "2026-12-04T21:24:07.813767Z"
     },
     {
       "symbol": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 276.71,
-      "prev_close": 275.91,
-      "change": 0.8,
-      "change_pct": 0.29,
+      "price": 275.83,
+      "prev_close": 276.4,
+      "change": -0.57,
+      "change_pct": -0.21,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:19.162137Z"
+      "updated_at": "2026-12-04T21:24:08.279173Z"
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Compa",
-      "price": 376.05,
-      "prev_close": 366.66,
-      "change": 9.39,
-      "change_pct": 2.56,
+      "price": 358.41,
+      "prev_close": 376.99,
+      "change": -18.58,
+      "change_pct": -4.93,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:19.621894Z"
+      "updated_at": "2026-12-04T21:24:08.638734Z"
     },
     {
       "symbol": "UMC",
       "name": "United Microelectronics Corporation",
-      "price": 14.47,
-      "prev_close": 14.0,
-      "change": 0.47,
-      "change_pct": 3.36,
+      "price": 13.84,
+      "prev_close": 14.24,
+      "change": -0.4,
+      "change_pct": -2.81,
       "currency": "USD",
       "market": "US",
-      "updated_at": "2026-12-04T08:47:20.073284Z"
+      "updated_at": "2026-12-04T21:24:09.062278Z"
     }
   ],
   "tw_stocks": [
@@ -1067,7 +1067,7 @@
       "change_pct": -2.8,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:23.125790Z"
+      "updated_at": "2026-12-04T21:24:12.763052Z"
     },
     {
       "symbol": "2317",
@@ -1078,7 +1078,7 @@
       "change_pct": -1.98,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:23.588853Z"
+      "updated_at": "2026-12-04T21:24:13.198941Z"
     },
     {
       "symbol": "2454",
@@ -1089,7 +1089,7 @@
       "change_pct": -3.87,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:24.039034Z"
+      "updated_at": "2026-12-04T21:24:13.610674Z"
     },
     {
       "symbol": "2382",
@@ -1100,7 +1100,7 @@
       "change_pct": -3.23,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:24.492417Z"
+      "updated_at": "2026-12-04T21:24:13.970970Z"
     },
     {
       "symbol": "2308",
@@ -1111,7 +1111,7 @@
       "change_pct": -2.83,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:24.944230Z"
+      "updated_at": "2026-12-04T21:24:14.367253Z"
     },
     {
       "symbol": "2303",
@@ -1122,7 +1122,7 @@
       "change_pct": -3.17,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:25.472832Z"
+      "updated_at": "2026-12-04T21:24:14.768695Z"
     },
     {
       "symbol": "2881",
@@ -1133,7 +1133,7 @@
       "change_pct": -4.04,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:25.921635Z"
+      "updated_at": "2026-12-04T21:24:15.201822Z"
     },
     {
       "symbol": "2882",
@@ -1144,7 +1144,7 @@
       "change_pct": -3.3,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:26.382100Z"
+      "updated_at": "2026-12-04T21:24:15.659995Z"
     },
     {
       "symbol": "2891",
@@ -1155,7 +1155,7 @@
       "change_pct": -2.6,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:26.837903Z"
+      "updated_at": "2026-12-04T21:24:16.046992Z"
     },
     {
       "symbol": "2886",
@@ -1166,7 +1166,7 @@
       "change_pct": -1.56,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:27.281446Z"
+      "updated_at": "2026-12-04T21:24:16.418963Z"
     },
     {
       "symbol": "2884",
@@ -1177,7 +1177,7 @@
       "change_pct": 2.18,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:29.272605Z"
+      "updated_at": "2026-12-04T21:24:17.876414Z"
     },
     {
       "symbol": "2885",
@@ -1188,7 +1188,7 @@
       "change_pct": -3.34,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:29.724354Z"
+      "updated_at": "2026-12-04T21:24:18.291863Z"
     },
     {
       "symbol": "2892",
@@ -1199,7 +1199,7 @@
       "change_pct": -0.26,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:31.233611Z"
+      "updated_at": "2026-12-04T21:24:18.650808Z"
     },
     {
       "symbol": "2883",
@@ -1210,7 +1210,7 @@
       "change_pct": -2.31,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:31.686797Z"
+      "updated_at": "2026-12-04T21:24:19.379698Z"
     },
     {
       "symbol": "2887",
@@ -1221,7 +1221,7 @@
       "change_pct": -0.89,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:32.141863Z"
+      "updated_at": "2026-12-04T21:24:19.731739Z"
     },
     {
       "symbol": "2412",
@@ -1232,7 +1232,7 @@
       "change_pct": 0.94,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:33.304421Z"
+      "updated_at": "2026-12-04T21:24:20.734899Z"
     },
     {
       "symbol": "2002",
@@ -1243,7 +1243,7 @@
       "change_pct": -1.14,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:33.762759Z"
+      "updated_at": "2026-12-04T21:24:21.102770Z"
     },
     {
       "symbol": "1301",
@@ -1254,7 +1254,7 @@
       "change_pct": -2.54,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:34.266059Z"
+      "updated_at": "2026-12-04T21:24:21.449507Z"
     },
     {
       "symbol": "1303",
@@ -1265,7 +1265,7 @@
       "change_pct": -3.49,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:34.746616Z"
+      "updated_at": "2026-12-04T21:24:21.927879Z"
     },
     {
       "symbol": "1326",
@@ -1276,7 +1276,7 @@
       "change_pct": -2.28,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:36.198788Z"
+      "updated_at": "2026-12-04T21:24:23.346934Z"
     },
     {
       "symbol": "2207",
@@ -1287,7 +1287,7 @@
       "change_pct": -0.58,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:36.657210Z"
+      "updated_at": "2026-12-04T21:24:23.817068Z"
     },
     {
       "symbol": "2357",
@@ -1298,7 +1298,7 @@
       "change_pct": -1.97,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:37.112001Z"
+      "updated_at": "2026-12-04T21:24:24.234075Z"
     },
     {
       "symbol": "2379",
@@ -1309,7 +1309,7 @@
       "change_pct": -2.11,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:37.629806Z"
+      "updated_at": "2026-12-04T21:24:24.599933Z"
     },
     {
       "symbol": "2395",
@@ -1320,7 +1320,7 @@
       "change_pct": -3.9,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:38.147411Z"
+      "updated_at": "2026-12-04T21:24:24.962720Z"
     },
     {
       "symbol": "3711",
@@ -1331,7 +1331,7 @@
       "change_pct": -2.03,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:38.590898Z"
+      "updated_at": "2026-12-04T21:24:25.378790Z"
     },
     {
       "symbol": "2376",
@@ -1342,7 +1342,7 @@
       "change_pct": -4.61,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:39.055733Z"
+      "updated_at": "2026-12-04T21:24:26.036876Z"
     },
     {
       "symbol": "2408",
@@ -1353,7 +1353,7 @@
       "change_pct": -2.85,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:39.523662Z"
+      "updated_at": "2026-12-04T21:24:26.498733Z"
     },
     {
       "symbol": "3008",
@@ -1364,7 +1364,7 @@
       "change_pct": -4.63,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:39.969958Z"
+      "updated_at": "2026-12-04T21:24:26.886603Z"
     },
     {
       "symbol": "2327",
@@ -1375,7 +1375,7 @@
       "change_pct": -3.76,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:40.429172Z"
+      "updated_at": "2026-12-04T21:24:27.418153Z"
     },
     {
       "symbol": "4938",
@@ -1386,7 +1386,7 @@
       "change_pct": -2.77,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:41.869553Z"
+      "updated_at": "2026-12-04T21:24:28.816754Z"
     },
     {
       "symbol": "2337",
@@ -1397,7 +1397,7 @@
       "change_pct": -3.49,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:42.306397Z"
+      "updated_at": "2026-12-04T21:24:29.231340Z"
     },
     {
       "symbol": "2344",
@@ -1408,7 +1408,7 @@
       "change_pct": -1.26,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:42.764723Z"
+      "updated_at": "2026-12-04T21:24:29.643890Z"
     },
     {
       "symbol": "2345",
@@ -1419,7 +1419,7 @@
       "change_pct": -8.75,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:43.211871Z"
+      "updated_at": "2026-12-04T21:24:30.061546Z"
     },
     {
       "symbol": "3034",
@@ -1430,7 +1430,7 @@
       "change_pct": -1.1,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:43.665895Z"
+      "updated_at": "2026-12-04T21:24:30.455678Z"
     },
     {
       "symbol": "3037",
@@ -1441,7 +1441,7 @@
       "change_pct": -4.37,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:44.163295Z"
+      "updated_at": "2026-12-04T21:24:30.844729Z"
     },
     {
       "symbol": "3045",
@@ -1452,7 +1452,7 @@
       "change_pct": 0.0,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:44.608091Z"
+      "updated_at": "2026-12-04T21:24:31.309512Z"
     },
     {
       "symbol": "3231",
@@ -1463,7 +1463,7 @@
       "change_pct": -1.5,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:45.058832Z"
+      "updated_at": "2026-12-04T21:24:31.683282Z"
     },
     {
       "symbol": "3533",
@@ -1474,7 +1474,7 @@
       "change_pct": -6.82,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:45.499875Z"
+      "updated_at": "2026-12-04T21:24:32.046399Z"
     },
     {
       "symbol": "4904",
@@ -1485,7 +1485,7 @@
       "change_pct": 0.49,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:45.986821Z"
+      "updated_at": "2026-12-04T21:24:32.523547Z"
     },
     {
       "symbol": "5871",
@@ -1496,7 +1496,7 @@
       "change_pct": -1.83,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:47.464958Z"
+      "updated_at": "2026-12-04T21:24:33.941973Z"
     },
     {
       "symbol": "6505",
@@ -1507,7 +1507,7 @@
       "change_pct": -4.77,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:47.912550Z"
+      "updated_at": "2026-12-04T21:24:34.291710Z"
     },
     {
       "symbol": "6669",
@@ -1518,7 +1518,7 @@
       "change_pct": -6.06,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:48.341344Z"
+      "updated_at": "2026-12-04T21:24:34.681516Z"
     },
     {
       "symbol": "6770",
@@ -1529,7 +1529,7 @@
       "change_pct": -3.64,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:48.764606Z"
+      "updated_at": "2026-12-04T21:24:35.083986Z"
     },
     {
       "symbol": "8046",
@@ -1540,7 +1540,7 @@
       "change_pct": -4.09,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:49.222621Z"
+      "updated_at": "2026-12-04T21:24:35.467976Z"
     },
     {
       "symbol": "9910",
@@ -1551,7 +1551,7 @@
       "change_pct": -4.65,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:49.674099Z"
+      "updated_at": "2026-12-04T21:24:35.860934Z"
     },
     {
       "symbol": "2105",
@@ -1562,7 +1562,7 @@
       "change_pct": -1.85,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:50.125818Z"
+      "updated_at": "2026-12-04T21:24:36.239099Z"
     },
     {
       "symbol": "2049",
@@ -1573,7 +1573,7 @@
       "change_pct": 1.98,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:50.566132Z"
+      "updated_at": "2026-12-04T21:24:36.693396Z"
     },
     {
       "symbol": "2915",
@@ -1584,7 +1584,7 @@
       "change_pct": -1.18,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:51.015440Z"
+      "updated_at": "2026-12-04T21:24:37.133119Z"
     },
     {
       "symbol": "1216",
@@ -1595,7 +1595,7 @@
       "change_pct": -1.05,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:51.471554Z"
+      "updated_at": "2026-12-04T21:24:37.541236Z"
     },
     {
       "symbol": "2801",
@@ -1606,7 +1606,7 @@
       "change_pct": -1.34,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:52.926658Z"
+      "updated_at": "2026-12-04T21:24:38.980235Z"
     },
     {
       "symbol": "1402",
@@ -1617,7 +1617,7 @@
       "change_pct": -1.52,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:53.481911Z"
+      "updated_at": "2026-12-04T21:24:39.333541Z"
     },
     {
       "symbol": "1101",
@@ -1628,7 +1628,7 @@
       "change_pct": -1.2,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:53.931048Z"
+      "updated_at": "2026-12-04T21:24:39.723807Z"
     },
     {
       "symbol": "1102",
@@ -1639,7 +1639,7 @@
       "change_pct": -0.46,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:54.411714Z"
+      "updated_at": "2026-12-04T21:24:40.109012Z"
     },
     {
       "symbol": "2912",
@@ -1650,7 +1650,7 @@
       "change_pct": -1.47,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:54.859828Z"
+      "updated_at": "2026-12-04T21:24:40.531790Z"
     },
     {
       "symbol": "2880",
@@ -1661,7 +1661,7 @@
       "change_pct": 0.72,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:55.962263Z"
+      "updated_at": "2026-12-04T21:24:41.412502Z"
     },
     {
       "symbol": "5880",
@@ -1672,7 +1672,7 @@
       "change_pct": -0.57,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:56.407167Z"
+      "updated_at": "2026-12-04T21:24:41.798239Z"
     },
     {
       "symbol": "2474",
@@ -1683,7 +1683,7 @@
       "change_pct": 0.25,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:56.855884Z"
+      "updated_at": "2026-12-04T21:24:42.188713Z"
     },
     {
       "symbol": "2352",
@@ -1694,7 +1694,7 @@
       "change_pct": 2.13,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:57.311309Z"
+      "updated_at": "2026-12-04T21:24:42.566914Z"
     },
     {
       "symbol": "2301",
@@ -1705,7 +1705,7 @@
       "change_pct": -5.22,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:58.766721Z"
+      "updated_at": "2026-12-04T21:24:48.322542Z"
     },
     {
       "symbol": "2356",
@@ -1716,7 +1716,7 @@
       "change_pct": -2.67,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:59.215407Z"
+      "updated_at": "2026-12-04T21:24:48.946211Z"
     },
     {
       "symbol": "2324",
@@ -1727,7 +1727,7 @@
       "change_pct": -2.05,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:47:59.666306Z"
+      "updated_at": "2026-12-04T21:24:49.294236Z"
     },
     {
       "symbol": "2353",
@@ -1738,7 +1738,7 @@
       "change_pct": -2.92,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:00.127080Z"
+      "updated_at": "2026-12-04T21:24:49.733742Z"
     },
     {
       "symbol": "2360",
@@ -1749,7 +1749,7 @@
       "change_pct": -4.46,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:00.603655Z"
+      "updated_at": "2026-12-04T21:24:50.133587Z"
     },
     {
       "symbol": "2347",
@@ -1760,7 +1760,7 @@
       "change_pct": -1.62,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:01.058100Z"
+      "updated_at": "2026-12-04T21:24:50.479660Z"
     },
     {
       "symbol": "2385",
@@ -1771,7 +1771,7 @@
       "change_pct": -1.48,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:01.565692Z"
+      "updated_at": "2026-12-04T21:24:50.871409Z"
     },
     {
       "symbol": "3006",
@@ -1782,7 +1782,7 @@
       "change_pct": -3.6,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:02.062525Z"
+      "updated_at": "2026-12-04T21:24:51.297321Z"
     },
     {
       "symbol": "4958",
@@ -1793,7 +1793,7 @@
       "change_pct": -4.01,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:02.918546Z"
+      "updated_at": "2026-12-04T21:24:51.989681Z"
     },
     {
       "symbol": "6176",
@@ -1804,7 +1804,7 @@
       "change_pct": -1.35,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:04.744814Z"
+      "updated_at": "2026-12-04T21:24:53.694096Z"
     },
     {
       "symbol": "6153",
@@ -1815,7 +1815,7 @@
       "change_pct": -3.41,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:05.181717Z"
+      "updated_at": "2026-12-04T21:24:54.131070Z"
     },
     {
       "symbol": "6202",
@@ -1826,7 +1826,7 @@
       "change_pct": 0.35,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:05.627225Z"
+      "updated_at": "2026-12-04T21:24:54.599187Z"
     },
     {
       "symbol": "6239",
@@ -1837,7 +1837,7 @@
       "change_pct": -3.56,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:06.074579Z"
+      "updated_at": "2026-12-04T21:24:54.982089Z"
     },
     {
       "symbol": "6415",
@@ -1848,7 +1848,7 @@
       "change_pct": -7.16,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:06.506248Z"
+      "updated_at": "2026-12-04T21:24:55.375867Z"
     },
     {
       "symbol": "6451",
@@ -1859,7 +1859,7 @@
       "change_pct": -5.7,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:06.942247Z"
+      "updated_at": "2026-12-04T21:24:55.729327Z"
     },
     {
       "symbol": "6657",
@@ -1870,7 +1870,7 @@
       "change_pct": 1.42,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:08.136778Z"
+      "updated_at": "2026-12-04T21:24:56.715950Z"
     },
     {
       "symbol": "2609",
@@ -1881,7 +1881,7 @@
       "change_pct": -1.2,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:09.625004Z"
+      "updated_at": "2026-12-04T21:24:58.153294Z"
     },
     {
       "symbol": "2615",
@@ -1892,7 +1892,7 @@
       "change_pct": -2.8,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:10.113772Z"
+      "updated_at": "2026-12-04T21:24:58.537677Z"
     },
     {
       "symbol": "2618",
@@ -1903,7 +1903,7 @@
       "change_pct": -3.76,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:10.567258Z"
+      "updated_at": "2026-12-04T21:24:58.939070Z"
     },
     {
       "symbol": "2603",
@@ -1914,7 +1914,7 @@
       "change_pct": -1.11,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:11.021606Z"
+      "updated_at": "2026-12-04T21:24:59.320814Z"
     },
     {
       "symbol": "2605",
@@ -1925,7 +1925,7 @@
       "change_pct": -0.94,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:11.493646Z"
+      "updated_at": "2026-12-04T21:24:59.789722Z"
     },
     {
       "symbol": "2606",
@@ -1936,7 +1936,7 @@
       "change_pct": -1.29,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:11.996290Z"
+      "updated_at": "2026-12-04T21:25:00.162779Z"
     },
     {
       "symbol": "2610",
@@ -1947,7 +1947,7 @@
       "change_pct": -1.63,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:12.451700Z"
+      "updated_at": "2026-12-04T21:25:00.584892Z"
     },
     {
       "symbol": "1904",
@@ -1958,7 +1958,7 @@
       "change_pct": -1.25,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:13.394954Z"
+      "updated_at": "2026-12-04T21:25:01.269788Z"
     },
     {
       "symbol": "1907",
@@ -1969,7 +1969,7 @@
       "change_pct": -0.6,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:13.901248Z"
+      "updated_at": "2026-12-04T21:25:01.654558Z"
     },
     {
       "symbol": "2101",
@@ -1980,7 +1980,7 @@
       "change_pct": 0.56,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:15.356386Z"
+      "updated_at": "2026-12-04T21:25:03.064290Z"
     },
     {
       "symbol": "2103",
@@ -1991,7 +1991,7 @@
       "change_pct": -1.7,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:15.864547Z"
+      "updated_at": "2026-12-04T21:25:03.417112Z"
     },
     {
       "symbol": "1590",
@@ -2002,7 +2002,7 @@
       "change_pct": 0.72,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:16.414009Z"
+      "updated_at": "2026-12-04T21:25:03.831529Z"
     },
     {
       "symbol": "6271",
@@ -2013,7 +2013,7 @@
       "change_pct": -3.75,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:17.251849Z"
+      "updated_at": "2026-12-04T21:25:04.500625Z"
     },
     {
       "symbol": "6278",
@@ -2024,10 +2024,10 @@
       "change_pct": -5.93,
       "currency": "TWD",
       "market": "TW",
-      "updated_at": "2026-12-04T08:48:17.696598Z"
+      "updated_at": "2026-12-04T21:25:04.857325Z"
     }
   ],
   "us_count": 96,
   "tw_count": 88,
-  "updated_at": "2026-12-04T08:48:19.091270Z"
+  "updated_at": "2026-12-04T21:25:06.188708Z"
 }
